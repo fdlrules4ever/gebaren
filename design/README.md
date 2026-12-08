@@ -1,5 +1,7 @@
 # Design mockups (step 2)
 
+**Chosen: direction A, Stilte** (2026-11-14). The comparison board was also shared as a private Claude artifact: https://claude.ai/artifact/3kCK7oKe4D5dXY6CVfK1BN
+
 There are three working, responsive HTML/CSS mockups for Gebaren v2:
 
 | File | Direction | In short |

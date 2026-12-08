@@ -1,6 +1,6 @@
 # Plan: Gebaren v2
 
-Status: **approved** (2026-11-14). Design: **direction A "Stilte"** was chosen (see `design/`). Project type: lightweight production.
+Status: **done** (approved 2026-11-14; built, switched over and old v1 resources cleaned up by 2026-11-15). Design: **direction A "Stilte"** was chosen (see `design/`). Project type: lightweight production.
 
 Background research: [research-sources.md](research-sources.md) and [research-design.md](research-design.md).
 
